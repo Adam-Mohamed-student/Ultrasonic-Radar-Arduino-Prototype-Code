@@ -2,7 +2,7 @@
 
 An Arduino ultrasonic radar prototype that sweeps an HC-SR04-style distance sensor with a servo and sends measurements to a Processing visualization. The repository also includes STL parts for a 3D-printed enclosure and model.
 
-<img width="960" height="838" alt="image" src="https://github.com/user-attachments/assets/af7390fa-f726-427d-b9cf-1e6179df9a90" />
+<img width="960" height="838" alt="image" src="https://github.com/user-attachments/assets/dfb0ef91-8bbd-4581-9361-b4b1e75ca040" />
 
 
 ## Features
@@ -91,6 +91,8 @@ It accepts simple newline-terminated commands:
 ## 3D Printing
 
 The STL folder/file set can be opened in a slicer such as Cura, PrusaSlicer, or Bambu Studio. Print settings depend on your printer and the exact model; calibrate fit and tolerances before final assembly. The split files are intended as the modular print set, while `FULL RADAR MODEL.stl` is provided for reference/one-piece printing.
+
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/64c2bc51-52c6-45a3-8dd7-268c10e7c203" />
 
 ## Notes
 
