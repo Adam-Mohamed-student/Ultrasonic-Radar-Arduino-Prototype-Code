@@ -2,7 +2,8 @@
 
 An Arduino ultrasonic radar prototype that sweeps an HC-SR04-style distance sensor with a servo and sends measurements to a Processing visualization. The repository also includes STL parts for a 3D-printed enclosure and model.
 
-> Replace this section with a photo or short demo GIF of the assembled project. A clear image is the fastest way for visitors to understand what the repository contains.
+<img width="960" height="838" alt="image" src="https://github.com/user-attachments/assets/af7390fa-f726-427d-b9cf-1e6179df9a90" />
+
 
 ## Features
 
