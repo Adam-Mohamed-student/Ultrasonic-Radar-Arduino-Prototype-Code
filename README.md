@@ -104,6 +104,3 @@ The STL folder/file set can be opened in a slicer such as Cura, PrusaSlicer, or 
 
 Issues and pull requests are welcome. Please describe the hardware board, sensor/servo models, software versions, wiring changes, and steps needed to reproduce any problem.
 
-## License
-
-No license is currently included. A license determines whether and how others may reuse, modify, and distribute this project. Add a license file (and update this section) before inviting reuse.
