@@ -1,0 +1,16 @@
+# Processing
+radar_log_*.csv
+out/
+*.autosave
+
+# Arduino IDE
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# OS metadata
+.Spotlight-V100
+.Trashes
